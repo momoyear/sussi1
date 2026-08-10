@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WorkBud> - 我帮你写文档</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <path d="M16 2L4 8v16l12 6 12-6V8L16 2z" fill="#10b981"/>
+                    <path d="M16 8L8 12v8l8 4 8-4v-8l-8-4z" fill="#fff"/>
+                    <circle cx="16" cy="16" r="3" fill="#10b981"/>
+                </svg>
+                <span class="logo-text">WORK<br>BUDDY<span class="arrow">></span></span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" class="active">首页</a></li>
+                <li><a href="#">定价</a></li>
+                <li><a href="#">文档</a></li>
+                <li><a href="#">活动</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn-download">下载</button>
+                <button class="btn-login">登录</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-bg-text">WORK BUDDY<span class="arrow">></span></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="brand-name">WORK<br>BUDDY<span class="arrow">></span></span>
+                    <span class="title-text">我帮你写文档</span>
+                </h1>
+                <p class="hero-subtitle">
+                    WorkBuddy 是腾讯出品的全场景 AI 办公工作台。说出要求、开始执行任务、交付完整成果。完美连接腾讯办公生态，你的办公好搭子
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn-primary">
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M10 2v12m0 0l-4-4m4 4l4-4M3 14v2a2 2 0 002 2h10a2 2 0 002-2v-2" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                        立即下载
+                    </button>
+                    <button class="btn-secondary">在线使用</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="mascot">
+                    <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='20' fill='%23f5f5f5'/%3E%3Crect x='60' y='40' width='80' height='80' rx='12' fill='%234a4a4a'/%3E%3Crect x='70' y='55' width='25' height='20' rx='4' fill='%2300d4aa'/%3E%3Crect x='105' y='55' width='25' height='20' rx='4' fill='%2300d4aa'/%3E%3Crect x='70' y='85' width='60' height='6' rx='3' fill='%23666'/%3E%3Crect x='85' y='125' width='30' height='50' rx='8' fill='%234a4a4a'/%3E%3Crect x='80' y='170' width='40' height='15' rx='5' fill='%23333'/%3E%3C/svg%3E" alt="WorkBud Mascot" class="mascot-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section class="showcase">
+        <div class="showcase-container">
+            <div class="app-window">
+                <div class="window-header">
+                    <div class="window-controls">
+                        <span class="control red"></span>
+                        <span class="control yellow"></span>
+                        <span class="control green"></span>
+                    </div>
+                </div>
+                <div class="window-body">
+                    <aside class="app-sidebar">
+                        <div class="sidebar-logo">
+                            <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+                                <path d="M16 2L4 8v16l12 6 12-6V8L16 2z" fill="#10b981"/>
+                                <path d="M16 8L8 12v8l8 4 8-4v-8l-8-4z" fill="#fff"/>
+                            </svg>
+                            <span>WORK<br>BUDDY<span class="arrow">></span></span>
+                        </div>
+                        <ul class="sidebar-menu">
+                            <li class="menu-item add-task">
+                                <span class="icon">+</span> 新建任务
+                            </li>
+                            <li class="menu-item">
+                                <span class="icon">🐾</span> Claw
+                            </li>
+                            <li class="menu-item">
+                                <span class="icon">👤</span> 专家
+                            </li>
+                            <li class="menu-item">
+                                <span class="icon">⚡</span> 技能
+                            </li>
+                            <li class="menu-item">
+                                <span class="icon">🧭</span> 探索
+                            </li>
+                            <li class="menu-item">
+                                <span class="icon">🔗</span> 连接器
+                            </li>
+                            <li class="menu-item">
+                                <span class="icon">⏱</span> 自动化
+                            </li>
+                        </ul>
+                        <div class="sidebar-tasks">
+                            <p class="tasks-label">任务</p>
+                            <ul class="task-list">
+                                <li class="task-item active">
+                                    <span class="check">✓</span> AI 行业趋势深度研究报告
+                                </li>
+                            </ul>
+                        </div>
+                    </aside>
+                    <main class="app-main">
+                        <h2 class="main-title">AI 行业趋势深度研究报告</h2>
+                        <div class="chat-thread">
+                            <div class="chat-message">
+                                <span class="msg-icon">🔍</span>
+                                <span class="msg-text">搜索 20 篇行业深度报告 <span class="arrow">›</span></span>
+                            </div>
+                            <div class="chat-response">
+                                信息已经足够丰富，我整合现有调研结果，撰写报告并交付。
+                            </div>
+                            <div class="chat-message">
+                                <span class="msg-icon">📝</span>
+                                <span class="msg-text">创建 .md .pptx .docx 格式的研究报告 <span class="arrow">›</span></span>
+                            </div>
+                            <div class="chat-response">
+                                交付 AI 行业趋势研究报告
+                            </div>
+                            <div class="report-summary">
+                                <h3>核心要点速览：</h3>
+                                <ul class="summary-list">
+                                    <li><span class="dot"></span><strong>一句话结论：</strong>2026 年的 AI 行业焦点已经从"模型参数大战"切换到"Agent 落地战"，资本仍在加速涌入算力，但 ROI 兑现窗口正在收窄。</li>
+                                    <li><span class="dot"></span><strong>六个最值得您关注的拐点：</strong></li>
+                                    <li class="sub-item">• Anthropic ARR 反超 OpenAI（约 300 亿 vs 250 亿美元），Claude Code 单产品撑起 25 亿——验证"价值变单点"路径。</li>
+                                    <li class="sub-item">• 北美四大云 2026 年 AI Capex ≈ 7100–7250 亿美元（同比 +77%），算力卖铲人仍是确定性最高的仓位。</li>
+                                    <li class="sub-item">• 多模态原生 + 推理时计算 + Agent 编排三位一体，前沿模型与开源差距收窄，开源 TOP2 被中国队占据。</li>
+                                    <li class="sub-item">• 中国大模型从规模竞争转向价值变现：豆包订阅、Kimi ARR 超 2 亿美元、DeepSeek 估值 450 亿。</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </main>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
